@@ -1,9 +1,9 @@
 {
   "$schema": "https://static.modelcontextprotocol.io/schemas/2025-09-29/server.schema.json",
   "name": "io.github.archerlliu/beijing-time-mcp",
-  "description": "An MCP server that provides [describe what your server does]",
+  "description": "An MCP server that provides Beijing time information",
   "repository": {
-    "url": "https://github.com/YOUR_USERNAME/YOUR_REPO",
+    "url": "https://github.com/archerlliu/time-mcp",
     "source": "github"
   },
   "version": "0.1.1",

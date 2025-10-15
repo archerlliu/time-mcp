@@ -2,7 +2,7 @@
 
 一个用于查询北京时间的MCP（Model Context Protocol）服务器。
 
-mcp-name: io.github.archerlliu/server-name
+mcp-name: io.github.archerlliu/beijing-time-mcp
 
 ## 功能
 
